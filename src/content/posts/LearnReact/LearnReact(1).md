@@ -13,7 +13,8 @@ description: 'After learning "Your First Components", I wrote this article to su
 
 >[!TIP] 总结
 > 英语部分，我们学习了resuable compoment， compoment， markup， sprinkle， capital letter。<br>
-代码部分： 我知道如何去定义一个compoment,然后去复用它，把几个喜欢的图片加了上去，最终实现了效果。
+代码部分： 我知道如何去定义一个compoment,然后去复用它，把几个喜欢的图片加了上去，最终实现了效果。<br>
+> 我觉得我在第一章花费的时间有点长，而且思维有点跳跃，因为什么都不懂，一切都还在熟悉的过程，我觉得后面我需要加快脚步，不会的先把问题留下，争取一天学一章。
 
 
 # English Part
