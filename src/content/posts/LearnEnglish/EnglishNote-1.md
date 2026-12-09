@@ -47,8 +47,10 @@ description: "Notes from my English learning journey."
 > 所以连在一起就是。**quota indicator**: 额度指示器。
 
 ![QUOTE]
-> briing a  message box context and quota indicator to toggle to personal plan.
+> bring a  message box context and quota indicator to toggle to personal plan.
 
 ![NOTE]
-> 这个开关是在 **Settings** ->
+> 这个开关是在 **Settings** ->Appearance → Advanced Settings → Context and quota indicator, 然后打开这个开关
+
+
 
