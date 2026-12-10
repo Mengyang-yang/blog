@@ -44,29 +44,38 @@ description: "Writing handbook, templates, and AI collaboration guidelines for M
 
 ---
 
-## 二、目录结构与核心系列
+## 二、目录结构与命名规范
 
 ```text
 src/content/posts/
-├── README.md                 # 本指南（draft: true，不发布）
-├── LearnEnglish/             # 英语学习系列：从真实网络帖子学英文
-│   ├── assets/               # 本系列本地图片统一放这里（复数 assets）
-│   └── EnglishNote-1.md
-├── LearnReact/               # React 学习系列：官方文档 + 英文 + 代码实战
-│   ├── assets/               # 建议统一命名为 assets（与 LearnEnglish 一致）
-│   ├── LearnReact(0).md
-│   ├── LearnReact(1).md
-│   ├── LearnReact(2).md
-│   └── Why Use React - The Pain of Traditional Web Dev.md
-└── *.md                      # 独立文章（工具评测、效率技巧、资源合集等）
+├── README.md                # 本指南（draft: true，不发布）
+├── learn-english/           # 英语学习系列：从真实网络帖子学英文
+│   ├── assets/              # 本系列本地图片统一放这里（复数 assets）
+│   └── note-01.md
+├── learn-react/             # React 学习系列：官方文档 + 英文 + 代码实战
+│   ├── assets/              # 本系列本地图片
+│   ├── 00-resources.md
+│   ├── 01-first-components.md
+│   ├── 02-import-export.md
+│   └── why-react.md
+├── tools/                   # 工具评测、CLI 技巧、macOS 与资源合集
+│   └── *.md
+└── blog-docs/               # 博客搭建与 AstroPaper 参考文档
+    └── *.md
 ```
+
+### 文件命名规范
+- **全小写 `kebab-case`**：只用小写字母、数字和连字符 `-`，不使用空格、括号或驼峰命名。
+- **简短聚焦**：控制在 **2~3 个词**以内（完整标题写在 Frontmatter 的 `title` 中，不需要塞进文件名）。
+- **系列编号**：按顺序推进的笔记用两位数字开头（如 `note-01.md`、`01-first-components.md`），方便侧边栏自然排序。
+- **不进 URL 的分组**：如果未来需要仅在本地分组、不想让目录名出现在 URL 中，目录名以下划线开头（如 `_drafts/`）。
 
 ### 当前两大主线
 
 | 系列 | 目录 | 核心方法 | 推荐 Tags |
 | :--- | :--- | :--- | :--- |
-| **LearnEnglish** | `LearnEnglish/` | 从 X 帖子、产品更新日志、英文文章中截取真实语料，拆解词汇/句型并结合实际使用场景消化 | `learn`, `English` |
-| **LearnReact** | `LearnReact/` | 边读 React 官方文档/教程边做双语笔记：**English Part**（攻克技术英语）+ **Code Part**（手写个性化 Demo）+ 延伸原理拆解 | `learn`, `React` |
+| **LearnEnglish** | `learn-english/` | 从 X 帖子、产品更新日志、英文文章中截取真实语料，拆解词汇/句型并结合实际使用场景消化 | `learn`, `English` |
+| **LearnReact** | `learn-react/` | 边读 React 官方文档/教程边做双语笔记：**English Part**（攻克技术英语）+ **Code Part**（手写个性化 Demo）+ 延伸原理拆解 | `learn`, `React` |
 
 > [!TIP] Tag 命名要保持统一
 > AstroPaper 会为每个 tag 生成独立分类页，拼写不一致（如把 `learn` 拼成 `learm`）会多出一个孤立标签。建议系列文章固定使用统一标签：`learn`、`English`、`React`。
@@ -244,4 +253,4 @@ date -u +"%Y-%m-%dT%H:%M:%S.000Z"
 - **学英语**：*“帮我拆解这篇 X 帖子里的地道表达，按 LearnEnglish 模板整理成草稿，并解释几个最值得记的搭配。”*
 - **学 React**：*“我刚看完 React 的 `<章节名>`，这是我的笔记和代码，请从技术顾问和英语老师两个角度帮我体检一下。”*
 - **防卡壳提问**：*“我看到 `<某个概念>` 有点晕，先用通俗的话给我讲清楚核心直觉，不要展开太深，我要先推进这一章。”*
-- **发布前审校**：*“帮我按 README 的发布前清单检查 `LearnEnglish/EnglishNote-X.md`，指出拼写、英文表达、技术细节和 Markdown 格式问题。”*
+- **发布前审校**：*“帮我按 README 的发布前清单检查 `learn-english/note-XX.md`，指出拼写、英文表达、技术细节和 Markdown 格式问题。”*

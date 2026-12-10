@@ -66,7 +66,7 @@ Chinese Meaning: 标签代码（标记）
 >[!NOTE]
 > 这句话也正好解释了什么是 markup，就是 mark up their content 的意思。像 `<h1>`、`<div></div>`、`<section>`、`<img />` 等这类包起来的 HTML（HyperText Markup Language）标签。
 
-我看官方 Define a component 那一段时候，一直没懂为什么过去的时候 HTML、CSS、JS 分开写，这样不挺好的？在我问 AI 之后，AI 给我的答案，我觉得挺对的。AI 的回答 - [Why Use React? The Pain of Traditional Web Development](https://www.mengyangblog.page/posts/learnreact/why-use-react---the-pain-of-traditional-web-dev/)
+我看官方 Define a component 那一段时候，一直没懂为什么过去的时候 HTML、CSS、JS 分开写，这样不挺好的？在我问 AI 之后，AI 给我的答案，我觉得挺对的。AI 的回答 - [Why Use React? The Pain of Traditional Web Development](https://www.mengyangblog.page/posts/learn-react/why-react/)
 
 ## sprinkle
 
