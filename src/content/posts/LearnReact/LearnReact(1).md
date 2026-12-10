@@ -12,14 +12,14 @@ description: 'After learning "Your First Components", I wrote this article to su
 ---
 
 >[!TIP] 总结
-> 英语部分，我们学习了resuable compoment， compoment， markup， sprinkle， capital letter。<br>
-代码部分： 我知道如何去定义一个compoment,然后去复用它，把几个喜欢的图片加了上去，最终实现了效果。<br>
+> 英语部分，我们学习了 reusable component，component，markup，sprinkle，capital letter。<br>
+> 代码部分：我知道如何去定义一个 component，然后去复用它，把几个喜欢的图片加了上去，最终实现了效果。<br>
 > 我觉得我在第一章花费的时间有点长，而且思维有点跳跃，因为什么都不懂，一切都还在熟悉的过程，我觉得后面我需要加快脚步，不会的先把问题留下，争取一天学一章。
 
 
 # English Part
 
-## resuable compoment
+## reusable component
 
 - Chinese Meaning: 可复用的、可嵌套的组件。
 
@@ -43,13 +43,13 @@ export default function Gallery() {
 }
 ```
 
-## compoment
+## component
 
 Chinese Meaning: 组件（元素）
 
 >[!QUOTE]
 > React applications are built from isolated pieces of UI called **components**. <br>
-> **翻译**：React应用是用一块块独立的叫UI的元素做出来的。
+> **翻译**：React 应用是由一块块被称为**组件（components）**的独立 UI 片段构建而成的。
 
 ## markup
 
@@ -60,13 +60,13 @@ Chinese Meaning: 标签代码（标记）
 > **回答：**是名词，做动词的时候是**mark up**。
 
 >[!NOTE]
->Traditionally when creating web pages, web developers marked up their content and then added interaction by sprinkling on some JavaScript.<br>
->**翻译**： 过去创作网页时候，网页开发者会给他们的内容做主食然后添加一些javascript上去。
+> Traditionally when creating web pages, web developers marked up their content and then added interaction by sprinkling on some JavaScript.<br>
+> **翻译**：过去制作网页时，网页开发者会先给内容做标记，然后再点缀一些 JavaScript 来添加交互。
 
 >[!NOTE]
-> 这句话也正好解释了什么是markup, 就是mark up their comtent的意思。像 `<h1>`、`<div></div>`、`<section>`、`<img />` 等这类包起来的 HTML（HyperText Markup Language）标签。
+> 这句话也正好解释了什么是 markup，就是 mark up their content 的意思。像 `<h1>`、`<div></div>`、`<section>`、`<img />` 等这类包起来的 HTML（HyperText Markup Language）标签。
 
-我看官方Define a compoment那一段时候，一直没懂为什么过去的时候HTML， CSS， JS分开写，这样不挺好的？在我问Ai之后，Ai给我的答案，我觉得挺对的。AI的回答- [Why Use React? The Pain of Traditional Web Development](https://www.mengyangblog.page/posts/learnreact/why-use-react---the-pain-of-traditional-web-dev/)
+我看官方 Define a component 那一段时候，一直没懂为什么过去的时候 HTML、CSS、JS 分开写，这样不挺好的？在我问 AI 之后，AI 给我的答案，我觉得挺对的。AI 的回答 - [Why Use React? The Pain of Traditional Web Development](https://www.mengyangblog.page/posts/learnreact/why-use-react---the-pain-of-traditional-web-dev/)
 
 ## sprinkle
 
@@ -86,7 +86,7 @@ function add() {
 }
 ```
 
-这是javscript
+这是 JavaScript
 
 That you can sprinkle with markup:
 
@@ -97,7 +97,7 @@ function Profile() {
     <>
       <h3>Learning English</h3>
       <img src="/English.jpg" alt="English" />
-      // 这些用小括号的都是属于markup
+      {/* 这些用尖括号的都是属于 markup */}
     </>
   );
 }
@@ -107,7 +107,7 @@ function Profile() {
 
 Chinese Meaning: 大写字母
 
-同样的，lowcase指的就是小写字母，是capital的反义词。
+同样的，lowercase 指的就是小写字母，是 capital 的反义词。
 
 > [!QUOTE]
 > Their names must start with a capital letter or they won't work.<br>
@@ -169,7 +169,7 @@ export default function Gallery() {
 官方文档提供了一些好用的**React open source community**:
 
 - [Material UI](https://mui.com/material-ui/)
-- [Chark UI](https://chakra-ui.com)
+- [Chakra UI](https://chakra-ui.com)
 
 还有一个
 
@@ -177,7 +177,7 @@ export default function Gallery() {
 
 # 参考资料
 
-  [Yuor First Compoments](https://react.dev/learn/your-first-component)
+- [Your First Component](https://react.dev/learn/your-first-component)
 
 
 

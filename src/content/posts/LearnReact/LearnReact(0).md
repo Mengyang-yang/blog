@@ -12,28 +12,28 @@ description: "Recording my journey of learning React(0)"
 
 # Resources
 
-## official Website
+## Official Website
 
-[Reactt](https://react.dev) React's official website
+[React](https://react.dev): React's official website
 
 ## Some Videos
 
 [Master React JS in easy way](https://www.youtube.com/watch?v=E8lXC2mR6-k&list=PL6hdXMaxZ1MDpfcVoebEY6WO5qHRfudJ6&index=1)
 
-# Other Resoucres
+# Other Resources
 
-## HTML&CSS&Javascript
+## HTML & CSS & JavaScript
 
-[MDN](developer.mozilla.org), Mozilla's developer documentation can be used like a dictionary when encountering JS or HTML/CSS issues.
+[MDN](https://developer.mozilla.org): Mozilla's developer documentation can be used like a dictionary when encountering JS or HTML/CSS issues.
 
-##AI tools
+## AI Tools
 
 Chat:
 
-- [Gemini](https://gemini.google.com/app): I usually use Gemini for English question, I think Gemini eexplain English very well.
-- [Claude](https://claude.ai)Sonnet 5.5 Medium is good for solving code problems.
+- [Gemini](https://gemini.google.com/app): I usually use Gemini for English questions. I think Gemini explains English very well.
+- [Claude](https://claude.ai): Sonnet 5.5 Medium is good for solving code problems.
 
 Agent:
 
-- [Antigravity](https://antigravity.google)AI models are feature-rich, it can help you do everything, whatever daily task or build an app.
-- [Claude Code](https://claude.com/product/claude-code) super duper good!
+- [Antigravity](https://antigravity.google): The AI models are feature-rich and can help you with everything, whether it's a daily task or building an app.
+- [Claude Code](https://claude.com/product/claude-code): super duper good!
